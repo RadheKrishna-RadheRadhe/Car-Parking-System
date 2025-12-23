@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Car Parking Entry</title>
+    <link rel="stylesheet" href="css/main.css" />
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="brand">RK Mall</div>
+
+        <!-- THEME TOGGLE BUTTON (PNG icons) -->
+        <button id="themeSwitch" aria-pressed="false" aria-label="Toggle theme">
+            <img id="themeIcon" src="icons/light.png" alt="Toggle Theme">
+        </button>
+    </div>
+
+    <div class="card">
+        <h1>Car Parking Entry</h1>
+        <form id="entryForm" style="text-align:center;">
+            <div class="row" style="margin-bottom:12px;">
+                <label>Vehicle Number:</label>
+                <input id="vehicleNumber" type="text" placeholder="e.g. MH12AB1234" required>
+            </div>
+
+            <div class="row" style="margin-top: 10px;">
+                <label for="carType">Select Car Type:</label>
+                <select id="carType" required>
+                    <option value="" disabled selected>Select Type</option>
+                    <option value="Hatchback">Hatchback</option>
+                    <option value="Sedan">Sedan</option>
+                    <option value="SUV">SUV</option>
+                </select>
+            </div>
+
+            <div class="row" style="margin-bottom:12px;">
+                <label>Do you have a movie ticket?</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="hasTicket" value="yes" required> Yes</label>
+                    <label><input type="radio" name="hasTicket" value="no" required> No</label>
+                </div>
+            </div>
+
+            <!-- Hidden ticket box -->
+            <div class="row" id="ticketBox" style="display:none; margin-bottom:12px;">
+                <label>Enter Ticket Key:</label>
+                <input id="ticketKey" type="text" placeholder="Enter your ticket code">
+            </div>
+
+            <button class="submit" type="submit">Assign</button>
+            <button class="submit" onclick="goToDashboard()">View Dashboard</button>
+            <button class="checkout" onclick="checkout()">Checkout</button>
+        </form>
+
+        <!-- Message container for displaying errors or info -->
+        <div id="message" style="color: red; margin-top: 15px; font-weight: bold;"></div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

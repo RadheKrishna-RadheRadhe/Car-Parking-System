@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parking Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css" />
+</head>
+
+<body>
+    <!-- Navbar -->
+    <div class="navbar">
+        <div class="brand">Parking Dashboard</div>
+        <button id="themeSwitch">
+            <img id="themeIcon" src="icons/light.png" alt="Theme Icon" />
+        </button>
+    </div>
+
+    <!-- Card Container -->
+    <div class="card">
+        <h1>Your Parking Details</h1>
+
+        <div id="parkingInfo" class="info">
+            <p><strong>Vehicle Number:</strong> <span id="vehicleNumber">N/A</span></p>
+            <p><strong>Slot ID:</strong> <span id="slotId">N/A</span></p>
+            <p><strong>Floor:</strong> <span id="floor">N/A</span></p>
+            <p><strong>Type:</strong> <span id="slotType">N/A</span></p>
+            <p><strong>Entry Time:</strong> <span id="entryTime">N/A</span></p>
+            <p><strong>Car Type:</strong> <span id="cartype">N/A</span></p>
+        </div>
+
+        <div id="messageBox"></div>
+
+        <button class="submit" onclick="goHome()">Back to Home</button>
+
+        <button class="submit" onclick="goToMap()">View Parking Map</button>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

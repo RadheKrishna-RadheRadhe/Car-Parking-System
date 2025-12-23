@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parking Map</title>
+    <link rel="stylesheet" href="css/map.css" />
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="brand">Mall Parking Slots</div>
+        
+        <!-- THEME TOGGLE BUTTON (PNG icons) -->
+        <button id="themeSwitch" aria-pressed="false" aria-label="Toggle theme">
+            <img id="themeIcon" src="icons/light.png" alt="Toggle Theme">
+        </button>
+    </div>
+
+    <!-- Floor Tabs -->
+    <div class="tabs">
+        <button class="tab active" onclick="switchFloor('B1')">B1 (Movie)</button>
+        <button class="tab" onclick="switchFloor('B2')">B2 (General)</button>
+        <button class="tab" onclick="switchFloor('B3')">B3 (General)</button>
+    </div>
+
+    <!-- Parking Grid -->
+    <div id="grid" class="grid"></div>
+
+    <button class="submit" onclick="goHome()">Back to Dashboard</button>
+
+    <script src="js/map.js"></script>
+</body>
+
+</html>

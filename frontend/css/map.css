@@ -1,0 +1,151 @@
+:root {
+    --bg: #f5f6f7;
+    --text: #111;
+    --card: #fff;
+    --accent: #0b87ff;
+    --accent-dark: #0669d1;
+}
+
+body.dark-mode {
+    --bg: #121316;
+    --text: #efefef;
+    --card: #1f2224;
+    --accent: #66aaff;
+    --accent-dark: #4488dd;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: background-color .25s, color .25s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.navbar {
+    width: 100%;
+    max-width: 800px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.brand {
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: #0b87ff;
+}
+
+.tabs {
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 8px 14px;
+    margin: 0 4px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    background: #ddd;
+    font-weight: bold;
+}
+
+.tab.active {
+    background: #0b87ff;
+    color: #fff;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 120px);
+    /* 2 columns */
+    grid-template-rows: repeat(8, 60px);
+    /* 8 rows */
+    gap: 10px;
+}
+
+.slot {
+    width: 120px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* Slot states */
+.available {
+    background: #d4edda;
+    color: #155724;
+}
+
+.occupied {
+    background: #e2e3e5;
+    color: #383d41;
+}
+
+/* Highlight user slot */
+.user-blue {
+    border: 3px solid blue;
+}
+
+.user-red {
+    border: 3px solid red;
+}
+
+/* Button */
+.submit {
+    margin: 22px auto 0;
+    display: block;
+    padding: 12px 22px;
+    border-radius: 8px;
+    border: none;
+    background: var(--accent);
+    color: white;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    transition: background .2s;
+}
+.submit:hover {
+    background: var(--accent-dark);
+}
+
+/* theme button */
+#themeSwitch {
+    width: 46px;
+    height: 46px;
+    border-radius: 10px;
+    border: none;
+    background: var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, .08);
+    transition: transform .14s, background .14s;
+    padding: 0;
+}
+
+#themeSwitch:hover {
+    transform: translateY(-2px)
+}
+
+/* icon image styling */
+#themeIcon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
